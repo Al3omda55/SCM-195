@@ -1,0 +1,40 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: service-b-195
+  namespace: scm-195
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: service-b-195
+  template:
+    metadata:
+      labels:
+        app: service-b-195
+    spec:
+      containers:
+        - name: service-b-195
+          image: service-b-195:1.0
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 50051
+          env:
+            - name: GRPC_PORT
+              value: "50051"
+            - name: CONFIG_PATH
+              value: "/app/assignment-config.json"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: service-b
+  namespace: scm-195
+spec:
+  type: ClusterIP
+  selector:
+    app: service-b-195
+  ports:
+    - name: grpc
+      port: 50051
+      targetPort: 50051

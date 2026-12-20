@@ -1,0 +1,22 @@
+{
+  "student_id": "194",
+  "assignment_number": 195,
+  "project": "Cloud: Allocation / Compute credits",
+  "namespace": "scm-195",
+  "images": {
+    "service_a": "service-a-195:1.0",
+    "service_b": "service-b-195:1.0"
+  },
+  "business_rule": {
+    "standard_instance_cost": 1,
+    "premium_instance_cost": 2,
+    "min_instances_per_allocation": 1,
+    "max_instances_per_allocation": 2
+  },
+  "initial_capacities": {
+    "195-R1": 215,
+    "195-R2": 220,
+    "195-R3": 225
+  }
+}
+
