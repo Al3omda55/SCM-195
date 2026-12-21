@@ -1,0 +1,23 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261221032829
+Username: AL3OMDA55\sasky
+RunAs User: AL3OMDA55\sasky
+Configuration Name: 
+Machine: AL3OMDA55 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File .\ci\pipeline.ps1
+Process ID: 31776
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is test-results/ci_pipeline_execution.log
+**********************
+Windows PowerShell transcript end
+End time: 20261221032829
+**********************
