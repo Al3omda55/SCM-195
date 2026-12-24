@@ -1,0 +1,50 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Service B (gRPC :50051)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/service-b/server.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "name": "Service A (REST/WS :8000, SOAP :8081)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/service-a/app.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "name": "Generate Tokens",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/generate_tokens.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "name": "Run All Tests",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/tests/test_all.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Run Full SCM-195 (Service B + Service A)",
+      "configurations": [
+        "Service B (gRPC :50051)",
+        "Service A (REST/WS :8000, SOAP :8081)"
+      ]
+    }
+  ]
+}

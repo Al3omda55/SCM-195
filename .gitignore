@@ -1,0 +1,5 @@
+
+set-jwt.ps1
+.env
+__pycache__/
+*.pyc
